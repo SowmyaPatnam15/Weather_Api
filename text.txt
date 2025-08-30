@@ -1,0 +1,2 @@
+43b384fac1c95028cd67d68e91d36933
+const apiUrl = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}`;
